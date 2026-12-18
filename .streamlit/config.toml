@@ -1,0 +1,26 @@
+# Widget theme for the white cards. Page colors and components: assets/style.css, spec in docs/design/design-system.md.
+# Emerald + white (90%), tangerine only for denial or risk. Type: Inter Tight + JetBrains Mono.
+[theme]
+base = "light"
+primaryColor = "#0A6B50"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#F3F8F5"
+textColor = "#0B2A21"
+font = "'Inter Tight':https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap"
+headingFont = "'Inter Tight':https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseRadius = "10px"
+borderColor = "#DDEAE3"
+showWidgetBorder = true
+
+[theme.sidebar]
+backgroundColor = "#F3F8F5"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+maxUploadSize = 1000

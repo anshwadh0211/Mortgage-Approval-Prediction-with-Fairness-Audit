@@ -1,0 +1,26 @@
+# data: too large for GitHub, see data/README.md to download
+data/raw/
+data/processed/
+
+# Python / environments
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# editors, OS, local tool state
+.DS_Store
+.vscode/
+.idea/
+.claude/
+.taste-skill/
+
+# private: MDD and validation work (not for GitHub)
+reports/__init__.py
+reports/mdd_*.py
+reports/tables/mdd_*
+reports/tables/validation_*
+reports/validation_report.md
+src/validation_tests.py
+test_plan.md

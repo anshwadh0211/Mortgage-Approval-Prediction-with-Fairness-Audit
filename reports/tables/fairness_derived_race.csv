@@ -1,0 +1,9 @@
+derived_race,count,actual approval %,predicted approval %,false denial %,missed denial %,disparate impact
+White,609084,84.268,85.487,6.052,40.163,1.0
+Race Not Available,144480,75.848,79.681,7.212,38.518,0.932
+Black or African American,80948,70.266,73.729,10.028,35.344,0.862
+Asian,55807,86.185,90.159,2.52,44.488,1.055
+Joint,22675,86.077,88.666,4.083,43.839,1.037
+American Indian or Alaska Native,6907,71.16,72.998,9.278,29.267,0.854
+2 or more minority races,2347,73.072,77.205,6.589,33.228,0.903
+Native Hawaiian or Other Pacific Islander,1918,72.211,76.538,7.509,35.084,0.895

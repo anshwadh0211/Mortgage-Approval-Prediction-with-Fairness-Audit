@@ -1,0 +1,5 @@
+derived_ethnicity,count,actual approval %,predicted approval %,false denial %,missed denial %,disparate impact
+Not Hispanic or Latino,650155,83.517,85.041,6.066,39.981,1.0
+Ethnicity Not Available,129937,75.999,79.829,7.118,38.498,0.939
+Hispanic or Latino,117448,77.417,80.222,7.119,36.825,0.943
+Joint,26509,85.213,87.857,3.998,40.918,1.033

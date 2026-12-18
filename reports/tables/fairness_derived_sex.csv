@@ -1,0 +1,5 @@
+derived_sex,count,actual approval %,predicted approval %,false denial %,missed denial %,disparate impact
+Joint,336189,86.666,89.063,4.076,44.465,1.074
+Male,317384,80.886,82.907,6.991,40.158,1.0
+Female,210622,77.862,78.225,8.771,32.491,0.944
+Sex Not Available,60084,72.136,78.215,7.263,40.622,0.943
